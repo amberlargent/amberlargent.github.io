@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
 
 /* The full Beyond the Role composition is the visual reference for this page. */
-.editorial-home{--display:'Cormorant Garamond',Georgia,serif;--hand:'Allura','Bodoni Moda',cursive;--rose:#b96d7c;--paper:#fffaf2}
+.editorial-home{--display:'Cormorant Garamond',Georgia,serif;--hand:'Allura','Bodoni Moda',cursive;--rose:#e46fa1;--paper:#fffafc}
 .editorial-home h1,.editorial-home h2,.editorial-home h3{font-family:var(--display)}
 .editorial-home .wrap{max-width:1320px}
 .editorial-home .hero.wrap{position:relative;isolation:isolate;overflow:hidden;background:var(--ivory);color:var(--ink);max-width:none;padding-block:48px 62px}
@@ -14,7 +14,7 @@
 .editorial-home .hero .hero-links{gap:15px 26px;margin-top:26px}
 .editorial-home .hero .hero-links a{color:var(--ruby)}
 .editorial-home .hero .hero-links a:focus-visible{outline-color:var(--teal)}
-.editorial-home .hero-art{background:var(--champagne);padding:18px;transform:rotate(2deg);box-shadow:none;border:1px solid #d0bd9d;max-width:350px;justify-self:center;width:100%;margin:0 15px 10px 0}
+.editorial-home .hero-art{background:var(--champagne);padding:18px;transform:rotate(2deg);box-shadow:none;border:1px solid #030303;max-width:350px;justify-self:center;width:100%;margin:0 15px 10px 0}
 .editorial-home .hero .hero-art img{width:100%;height:auto;max-height:380px;display:block}
 .editorial-home .education-spread{border-top:1px solid var(--line);padding-top:56px}
 .editorial-home .education-spread>h2{font-size:clamp(34px,4vw,55px);font-weight:600;max-width:none;margin-bottom:38px}
@@ -22,8 +22,8 @@
 .editorial-home .graduate-degree{border-top:3px solid var(--ruby);padding-top:24px}
 .editorial-home .graduate-degree h3{font-size:clamp(38px,4.2vw,57px);font-weight:600;line-height:1.03}
 .editorial-home .graduate-degree h3 em{font-weight:500}
-.editorial-home .undergraduate-degree{background:#eee6d9;margin-top:65px;border:0;padding:28px 30px 15px;position:relative}
-.editorial-home .undergraduate-degree:before{content:'';position:absolute;left:22px;right:22px;top:-8px;border-top:1px solid #c5b29c}
+.editorial-home .undergraduate-degree{background:#cfd2b4;margin-top:65px;border:0;padding:28px 30px 15px;position:relative}
+.editorial-home .undergraduate-degree:before{content:'';position:absolute;left:22px;right:22px;top:-8px;border-top:1px solid #cfd2b4}
 .editorial-home .undergraduate-degree h3{font-size:35px}
 .editorial-home .degree-level{margin-bottom:14px}
 .editorial-home #work{border-top:0;padding-top:30px}
@@ -45,7 +45,7 @@
 .editorial-home .project-list>article:nth-child(3){background:var(--paper);border-top:5px solid var(--champagne);padding:24px 28px 16px}
 .editorial-home .project-list>article:nth-child(4){padding:30px;align-self:start}
 .editorial-home .project-list>article:nth-child(5){padding-top:35px;border-top:1px solid var(--line)}
-.editorial-home .expertise{background:#eee6d9}
+.editorial-home .expertise{background:#cfd2b4}
 .editorial-home .expertise .section-head h2{font-weight:600;font-size:clamp(27px,4vw,53px)}
 .editorial-home .expertise-list dt{font-family:var(--display);font-weight:600;font-size:32px}
 .editorial-home .philosophy h2{font-size:clamp(30px,4.3vw,59px);font-weight:600}
